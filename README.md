@@ -22,3 +22,7 @@ Para rodar o projeto:
 
 Para abrir o prisma studio no navegador:
 - npx prisma studio
+
+Dupla: <br>
+Lucas Melo dos Santos Miranda <br>
+Caio Lene Campos Magalhães <br>
